@@ -124,7 +124,18 @@ nav {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
   overflow: hidden;
 }
+.dropdown-menu {
+  top: calc(100% + 8px);
+}
 
+.dropdown::before {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 8px;
+}
 .dropdown:hover .dropdown-menu {
   display: block;
 }
